@@ -1,0 +1,15 @@
+# ARA 2909 — local-first garden guardian: keep personal data out of git
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+dist/
+# Safety notes, key holders and travel plans stay local
+safety*.json
+private-notes/
+*.local.md
